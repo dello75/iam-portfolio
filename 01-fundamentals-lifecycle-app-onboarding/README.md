@@ -26,24 +26,24 @@ New hires need access on day one, leavers must lose it right away, and sign-in p
 ![[Creating the Test User]](./screenshots/lab%201%20%231%20%281%29.png)
 *[Caption]*
 
-![[Resetting Temporary Passwords]](./screenshots/Lab1%20%232%20%281%29.png)
-*[Caption]*
+![Lab1 #2](https://github.com/user-attachments/assets/c9969604-f866-44f2-b7c6-9db33d8014f3)
+
 
 ![[Verifying User Status & Lifecycle Control]](./screenshots/Lab1%20%233%20%281%29.png)
 *[Caption]*
 
 ### Lab 2
-![[Assigning Users to Groups (RBAC)]](./screenshots/Lab2%20%281%29.png)
+<img width="1318" height="548" alt="lab2 #1" src="https://github.com/user-attachments/assets/bc4c2522-90c2-4044-b64e-dccdd807fbb0" />
+
+
+![Lab22](https://github.com/user-attachments/assets/c30058e4-9930-44bf-ab4a-99211354a78a)
 *[Caption]*
 
-![[Analyzing Authentication and Sign-In Logs]](./screenshots/Lab2%232%20%281%29.png)
-*[Caption]*
+![Lab2 3](https://github.com/user-attachments/assets/2187417c-0f3f-4bf9-ad86-6b1d9ee2cedd)
+*[Application Onboarding (Zoom Intergration]*
 
-![[Application Onboarding (Zoom Intergration]](./screenshots/Lab2%233%20%281%29.png)
-*[Caption]*
-
-![[Account Lifecycle]](./screenshots/Lab2%234%20%281%29.png)
-*[Caption]*
+![Lab2 4](https://github.com/user-attachments/assets/95561e49-66a5-4ed6-ac97-980406e0531c)
+*[Account Lifecycle]*
 
 ### Lab 3
 ![[SAML Configuration]](./screenshots/Lab%233.2%20%281%29.png)
