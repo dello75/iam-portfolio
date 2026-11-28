@@ -35,7 +35,7 @@ New hires need access on day one, leavers must lose it right away, and sign-in p
 
 ### Lab 2
 
-![Assigning users to groups (RBAC)](././
+![Assigning users to groups (RBAC)](./screenshots/Lab%202-1.png)
 *Assigning users to groups (RBAC): the Engineering-Team group with its member.*
 
 ![Analyzing authentication and sign-in logs](./screenshots/Lab2-2.png)
