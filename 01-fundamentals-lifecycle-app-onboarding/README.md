@@ -23,31 +23,35 @@ New hires need access on day one, leavers must lose it right away, and sign-in p
 ## 5. Evidence
 
 ### Lab 1
-![[Creating the Test User]](./screenshots/lab%201%20%231%20%281%29.png)
-*[Caption]*
 
-![Lab1 #2](https://github.com/user-attachments/assets/c9969604-f866-44f2-b7c6-9db33d8014f3)
+![Creating the test user](./screenshots/lab%201%20%231%20%281%29.png)
+*Creating the test user.*
 
+![Lab 1 step 2](./screenshots/Lab%201-2.png)
+*Resetting Temporary Passwords*
 
-![[Verifying User Status & Lifecycle Control]](./screenshots/Lab1%20%233%20%281%29.png)
-*[Caption]*
+![Verifying user status and lifecycle control](./screenshots/Lab1%20%233%20%281%29.png)
+*Verifying user status and lifecycle control.*
 
 ### Lab 2
-<img width="1318" height="548" alt="lab2 #1" src="https://github.com/user-attachments/assets/bc4c2522-90c2-4044-b64e-dccdd807fbb0" />
 
+![Assigning users to groups (RBAC)](<img width="1318" height="548" alt="lab2 #1" src="https://github.com/user-attachments/assets/d3ad9d39-ffdc-487c-82ad-8f2cbc7842b3" />
+)
+*Assigning users to groups (RBAC): the Engineering-Team group with its member.*
 
-![Lab22](https://github.com/user-attachments/assets/c30058e4-9930-44bf-ab4a-99211354a78a)
-*[Caption]*
+![Analyzing authentication and sign-in logs](./screenshots/Lab2-2.png)
+*Account lifecycle.*
 
-![Lab2 3](https://github.com/user-attachments/assets/2187417c-0f3f-4bf9-ad86-6b1d9ee2cedd)
-*[Application Onboarding (Zoom Intergration]*
+![Application onboarding (Zoom integration)](./screenshots/Lab%202-3.png)
+*Account lifecycle.*
 
-![Lab2 4](https://github.com/user-attachments/assets/95561e49-66a5-4ed6-ac97-980406e0531c)
-*[Account Lifecycle]*
+![Account lifecycle](./screenshots/Lab%202-4.png)
+*Analyzing Authentication and Sign-in Logs*
 
 ### Lab 3
-![[SAML Configuration]](./screenshots/Lab%233.2%20%281%29.png)
-*[Caption]*
+
+![SAML configuration](./screenshots/Lab%233.2%20%281%29.png)
+*Appliation Onboarding*
 
 ## 6. Recommendation
 Assign access to groups, not individuals, so permissions stay clean and manageable as the team changes. Automate provisioning with SCIM so access is ready on day one, and disable accounts promptly when people leave.
@@ -55,4 +59,4 @@ Assign access to groups, not individuals, so permissions stay clean and manageab
 ## 7. What I learned and would do differently
 Group-based access saves time and stops access drift. Sign-in logs work like security cameras: they show exactly why a login failed, so you can fix it fast instead of guessing.
 
-*[Add one thing you would do differently next time.]*
+Next time I would map out the group structure before building and capture screenshots as I go, so the evidence is organized from the start.
