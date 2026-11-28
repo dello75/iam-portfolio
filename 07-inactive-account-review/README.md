@@ -72,4 +72,4 @@ Disable the high-risk accounts now, review the medium-risk ones with their manag
 ## 7. What I learned and would do differently
 Unused accounts are like spare keys under the doormat. Nobody remembers they exist, which is why they're dangerous. A regular review turns forgotten keys into a clean key list.
 
-[Add one thing you would do differently.]
+Next time I would check each account against HR records before disabling it, so I don't lock out someone who is on leave and not actually gone.
