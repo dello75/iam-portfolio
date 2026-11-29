@@ -125,4 +125,4 @@ Start with the logs, not with guesses. Confirm the fix in the same logs.
 ## 7. What I learned and would do differently
 Every failure leaves a trail. Symptom, cause, fix, verify.
 
-[Add one thing you would do differently.]
+Next time I would keep a short runbook of symptom, cause, and fix for each failure, so the next person to hit the same problem can solve it faster.
