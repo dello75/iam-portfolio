@@ -88,4 +88,4 @@ Report first, delete second. Run the script in simulation mode, review the resul
 ## 7. What I learned and would do differently
 Automation is great at routine work, but you map the room first and check what it picked up before you empty the bin.
 
-[Add one thing you would do differently.]
+Next time I would match on employee ID as well as email, so two different people who share an email wouldn't get flagged as the same person.
