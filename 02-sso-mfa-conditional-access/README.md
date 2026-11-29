@@ -83,4 +83,4 @@ Use SSO so people sign in once, require MFA, and use Conditional Access to add e
 ## 7. What I learned and would do differently
 SSO is the fast lane, MFA is the ID check, and Conditional Access looks at the context before letting you in. Together they make sign-in secure without making it painful.
 
-[Add one thing you would do differently.]
+Next time I would run the Conditional Access policy in report-only mode first, so I could see who it would affect before turning it on.
