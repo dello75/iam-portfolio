@@ -74,4 +74,4 @@ Remove old access when someone moves, disable accounts when they leave, keep adm
 ## 7. What I learned and would do differently
 Standard users get a keycard for their floor. Admins get the master key, so that key should be rare, logged, and reviewed. The fewer master keys in circulation, the smaller the blast radius.
 
-[Add one thing you would do differently.]
+Next time I would set up an alert for any sign-in by the break-glass account, so its use gets noticed right away and not just reviewed later.
