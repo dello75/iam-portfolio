@@ -67,4 +67,4 @@ Let attributes handle routine access automatically. Put everything else behind a
 ## 7. What I learned and would do differently
 Attributes work like a room key you get at check-in: automatic and based on who you are. Access packages work like a front desk: you ask, someone approves, and the access ends on its own.
 
-[Add one thing you would do differently.]
+Next time I would test the group rule with users who have a blank or misspelled department, to see what happens at the edges before relying on it.
